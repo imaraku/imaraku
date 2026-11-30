@@ -454,5 +454,11 @@
     "url": "https://event.rakuten.co.jp/xmas/tieup/grandcoupon",
     "point": "要確認",
     "detected_at": "2026-11-30"
+  },
+  {
+    "name": "live",
+    "url": "https://event.rakuten.co.jp/campaign/supersale/20261204tlgym/special/live",
+    "point": "要確認",
+    "detected_at": "2026-11-30"
   }
 ]
