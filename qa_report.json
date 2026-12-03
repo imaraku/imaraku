@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-03T03:04:32.097497+09:00",
+  "audited_at": "2026-12-04T07:02:02.491470+09:00",
   "auditor": "カナ",
   "summary": {
     "fail": 0,
@@ -72,7 +72,6 @@
         "非キャンペーンURL: https://event.rakuten.co.jp/area/ehime/sustainable",
         "非キャンペーンURL: https://event.rakuten.co.jp/area/kanagawa/exhibition",
         "非キャンペーンURL: https://event.rakuten.co.jp/area/kumamotoouen",
-        "非キャンペーンURL: https://event.rakuten.co.jp/food/500coupon",
         "非キャンペーンURL: https://event.rakuten.co.jp/food/limited",
         "非キャンペーンURL: https://event.rakuten.co.jp/oseibo/coupon",
         "非キャンペーンURL: https://event.rakuten.co.jp/oseibo/special/point",
@@ -103,12 +102,12 @@
       "name": "posted_slots カバレッジ",
       "status": "WARN",
       "issues": [
+        "2026-12-03: 投稿0件",
         "2026-12-02: 投稿0件",
         "2026-12-01: 投稿0件",
         "2026-11-30: 投稿0件",
         "2026-11-29: 投稿0件",
-        "2026-11-28: 投稿0件",
-        "2026-11-27: 投稿0件"
+        "2026-11-28: 投稿0件"
       ]
     },
     {
