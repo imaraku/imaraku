@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-04T07:02:02.491470+09:00",
+  "audited_at": "2026-12-04T20:29:01.718408+09:00",
   "auditor": "カナ",
   "summary": {
     "fail": 0,
@@ -10,7 +10,7 @@
     {
       "name": "new_campaigns ノイズチェック",
       "status": "WARN",
-      "count": 77,
+      "count": 75,
       "issues": [
         "非キャンペーンURL: https://event.rakuten.co.jp/fashion/collection/shoes/women",
         "非キャンペーンURL: https://event.rakuten.co.jp/disney/special/raingoods",
@@ -61,7 +61,6 @@
         "非キャンペーンURL: https://event.rakuten.co.jp/fashion/newarrival",
         "非キャンペーンURL: https://event.rakuten.co.jp/brand/officialshop/interior",
         "非キャンペーンURL: https://event.rakuten.co.jp/interior/season/awlife",
-        "非キャンペーンURL: https://event.rakuten.co.jp/toshikoshi/coupon",
         "非キャンペーンURL: https://event.rakuten.co.jp/fashion/collection/outerwear/men",
         "非キャンペーンURL: https://event.rakuten.co.jp/fashion/collection/outerwear/women",
         "非キャンペーンURL: https://event.rakuten.co.jp/fashion/collection/tops-men",
