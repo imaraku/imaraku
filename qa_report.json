@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-10T20:10:42.080149+09:00",
+  "audited_at": "2026-12-11T20:58:18.060426+09:00",
   "auditor": "カナ",
   "summary": {
     "fail": 0,
@@ -10,7 +10,7 @@
     {
       "name": "new_campaigns ノイズチェック",
       "status": "WARN",
-      "count": 77,
+      "count": 76,
       "issues": [
         "非キャンペーンURL: https://event.rakuten.co.jp/fashion/collection/shoes/women",
         "非キャンペーンURL: https://event.rakuten.co.jp/disney/special/raingoods",
@@ -101,12 +101,12 @@
       "name": "posted_slots カバレッジ",
       "status": "WARN",
       "issues": [
+        "2026-12-10: 投稿0件",
         "2026-12-09: 投稿0件",
         "2026-12-08: 投稿0件",
         "2026-12-07: 投稿0件",
         "2026-12-06: 投稿0件",
-        "2026-12-05: 投稿0件",
-        "2026-12-04: 投稿0件"
+        "2026-12-05: 投稿0件"
       ]
     },
     {
