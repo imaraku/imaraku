@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-13T18:56:35.495769+09:00",
+  "audited_at": "2026-12-14T19:36:13.331394+09:00",
   "auditor": "カナ",
   "summary": {
     "fail": 0,
@@ -10,7 +10,7 @@
     {
       "name": "new_campaigns ノイズチェック",
       "status": "WARN",
-      "count": 76,
+      "count": 72,
       "issues": [
         "非キャンペーンURL: https://event.rakuten.co.jp/fashion/collection/shoes/women",
         "非キャンペーンURL: https://event.rakuten.co.jp/disney/special/raingoods",
@@ -72,8 +72,6 @@
         "非キャンペーンURL: https://event.rakuten.co.jp/area/kanagawa/exhibition",
         "非キャンペーンURL: https://event.rakuten.co.jp/area/kumamotoouen",
         "非キャンペーンURL: https://event.rakuten.co.jp/food/limited",
-        "非キャンペーンURL: https://event.rakuten.co.jp/oseibo/coupon",
-        "非キャンペーンURL: https://event.rakuten.co.jp/oseibo/special/point",
         "非キャンペーンURL: https://event.rakuten.co.jp/xmas/coupon",
         "非キャンペーンURL: https://event.rakuten.co.jp/xmas/special/point",
         "非キャンペーンURL: https://event.rakuten.co.jp/xmas/tieup/grandcoupon",
@@ -101,12 +99,12 @@
       "name": "posted_slots カバレッジ",
       "status": "WARN",
       "issues": [
+        "2026-12-13: 投稿0件",
         "2026-12-12: 投稿0件",
         "2026-12-11: 投稿0件",
         "2026-12-10: 投稿0件",
         "2026-12-09: 投稿0件",
-        "2026-12-08: 投稿0件",
-        "2026-12-07: 投稿0件"
+        "2026-12-08: 投稿0件"
       ]
     },
     {
