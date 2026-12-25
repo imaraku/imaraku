@@ -22,7 +22,7 @@
   "keirou": false,
   "oseibo": false,
   "osechi": true,
-  "xmas": true,
+  "xmas": false,
   "valentine": false,
   "whiteday": false,
   "supersale": false
