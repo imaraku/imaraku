@@ -448,5 +448,17 @@
     "url": "https://event.rakuten.co.jp/genre/campaign/mobile",
     "point": "要確認",
     "detected_at": "2026-12-31"
+  },
+  {
+    "name": "Rakuten Original 1周年記念祭 ｜クーポン・抽選プレゼント",
+    "url": "https://event.rakuten.co.jp/rakuten_original/campaign",
+    "point": "要確認",
+    "detected_at": "2026-12-31"
+  },
+  {
+    "name": "楽天スーパーDEAL｜エントリー＆条件達成で+5％ポイントバックキャンペーン",
+    "url": "https://event.rakuten.co.jp/superdeal/campaign/brand/tamago-kichi",
+    "point": "要確認",
+    "detected_at": "2026-12-31"
   }
 ]
