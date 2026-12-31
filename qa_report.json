@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-30T12:22:45.232496+09:00",
+  "audited_at": "2026-12-31T12:32:19.068588+09:00",
   "auditor": "カナ",
   "summary": {
     "fail": 0,
@@ -10,7 +10,7 @@
     {
       "name": "new_campaigns ノイズチェック",
       "status": "WARN",
-      "count": 65,
+      "count": 74,
       "issues": [
         "非キャンペーンURL: https://event.rakuten.co.jp/fashion/collection/shoes/women",
         "非キャンペーンURL: https://event.rakuten.co.jp/disney/special/raingoods",
@@ -70,13 +70,21 @@
         "非キャンペーンURL: https://event.rakuten.co.jp/area/kanagawa/exhibition",
         "非キャンペーンURL: https://event.rakuten.co.jp/area/kumamotoouen",
         "非キャンペーンURL: https://event.rakuten.co.jp/food/limited",
-        "name短すぎ: 'live' → https://event.rakuten.co.jp/campaign/supersale/20261204tlgym/special/live"
+        "name短すぎ: 'live' → https://event.rakuten.co.jp/campaign/supersale/20261204tlgym/special/live",
+        "非キャンペーンURL: https://event.rakuten.co.jp/area/akita/exhibition",
+        "非キャンペーンURL: https://event.rakuten.co.jp/area/ibaraki/exhibition",
+        "非キャンペーンURL: https://event.rakuten.co.jp/area/japan/alic/motto_kokusancheese/02",
+        "非キャンペーンURL: https://event.rakuten.co.jp/area/uwajimashi/exhibition",
+        "非キャンペーンURL: https://event.rakuten.co.jp/brand/cross-genre",
+        "name短すぎ: '大感謝祭' → https://event.rakuten.co.jp/campaign/thanks",
+        "非キャンペーンURL: https://event.rakuten.co.jp/furusato/special/point-campaign",
+        "非キャンペーンURL: https://event.rakuten.co.jp/rakuten_original/campaign"
       ]
     },
     {
       "name": "expired_entries 鮮度",
       "status": "PASS",
-      "count": 3,
+      "count": 4,
       "issues": []
     },
     {
@@ -94,12 +102,12 @@
       "name": "posted_slots カバレッジ",
       "status": "WARN",
       "issues": [
+        "2026-12-30: 投稿0件",
         "2026-12-29: 投稿0件",
         "2026-12-28: 投稿0件",
         "2026-12-27: 投稿0件",
         "2026-12-26: 投稿0件",
-        "2026-12-25: 投稿0件",
-        "2026-12-24: 投稿0件"
+        "2026-12-25: 投稿0件"
       ]
     },
     {
