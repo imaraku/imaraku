@@ -21,7 +21,7 @@
   "ochugen": false,
   "keirou": false,
   "oseibo": false,
-  "osechi": true,
+  "osechi": false,
   "xmas": false,
   "valentine": false,
   "whiteday": false,
